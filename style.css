@@ -1,0 +1,120 @@
+* {
+    margin: 0px;
+    padding: 0px;
+    box-sizing: border-box;
+}
+
+header {
+    padding-top: 10px;
+    display: flex;
+    background-color: #1A1D24;
+    color: #FF0000;
+    padding: 15px;
+    justify-content: space-between;
+}
+
+body {
+    background-color: #262A34;
+    width: 1450px;
+}
+
+
+
+input {
+    margin-top: 45px;
+    border-radius: 2px;
+    padding: 10px 250px 10px 10px;
+    background-color: #1A1D24;
+    border: none;
+    color: white;
+    margin-right: 800px;
+}
+section{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+}
+
+.img1 {
+    margin-top: 35px;
+    width: 1250px;
+    height: 314px;
+}
+input{
+
+}
+.list {
+    max-width: 1260px;
+    display: flex;
+    flex-wrap: wrap;
+    height: 500px;
+    gap: 20px;
+    padding-top: 45px;
+    align-items: center;
+}
+
+.box {
+    margin-top: 10px;
+    padding-left: 16px;
+    padding-right: 16px;
+    display: flex;
+    flex-direction: column;
+    width: 300px;
+    height: 350px;
+    border-radius: 10px;
+    box-shadow: 0px 0px 15px white;
+    gap: 10px;
+  background: transparent;
+}
+.img{
+    background: none;
+    width: 233px;
+    height: 199px;
+    margin-left: 20px;
+    margin-top: 7px;
+  background: transparent;
+}
+.p1 {
+    font-family: Inter;
+    font-weight: 600;
+    font-style: Semi Bold;
+    font-size: 14px;
+    color: white;
+}
+
+.p2 {
+    font-family: Inter;
+    font-weight: 600;
+    font-style: Semi Bold;
+    font-size: 11px;
+    color: #E23E3E;
+}
+
+.p3 {
+    font-family: Inter;
+    font-weight: 600;
+    font-style: Semi Bold;
+    font-size: 11px;
+    color: #9A9A9A;
+}
+
+.box2 {
+    display: flex;
+    justify-content: space-between;
+    font-family: Inter;
+    font-weight: 400;
+    font-style: Regular;
+    font-size: 10px;
+    color: #FFFF;
+}
+
+button {
+    width: 268px;
+    height: 28px;
+    border-radius: 5px;
+    opacity: 1;
+    background-color: #E13E3E;
+    border: none;
+    color: white;
+}
